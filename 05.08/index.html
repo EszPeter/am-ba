@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #container {
+            display: flex;
+            align-items: center;
+
+            flex-direction: column;
+
+            padding: 30px;
+            background-color: antiquewhite;
+            min-height: 790px;
+            height: fit-content ;
+        }
+
+        #nagydiv{
+            border: 3px solid black;
+            background-color: aliceblue;
+        }
+
+        div {
+            padding: 15px;
+        }
+
+        .sor {
+            display: flex;
+            align-items: center;
+            height: 50px;
+            padding: 0;
+            padding-top: 5px;
+        }
+
+        .cella {
+            display: flex;
+            border: 2px solid black;
+            width: 50px;
+            height: 50px;
+            margin: 1px;
+            justify-content: center;
+            align-items: center;
+            padding: 0;
+
+        }
+
+        img {
+            height: 40px;
+            width: 40px;
+
+        }
+        #valtas{
+            background-color: aliceblue;
+            border: 2px double black;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="container">
+        <div style="padding-top: 0px;"><h1>AMŐBA JÁTÉK</h1></div>
+        <div> <label for="csuszka">Méret</label>
+            <input type="range" min="3" max="9" id="csuszka" oninput="ErtekMutatoValt()">
+            <span id="ertekmutato"></span>
+        </div>
+        <div style="padding-top: 0px;"><input type="button" value="Kezdés" onclick="DivGeneralas()"></div>
+
+
+
+        <div id="nagydiv"></div>
+
+        <br>
+        <div id="valtas"> <input type="radio" name="radio" id="x">
+            <label for="x"><img src="6372150.png" alt=""></label>
+
+            <input type="radio" name="radio" id="o">
+            <label for="o"><img src="circle_PNG63.png" alt=""></label>
+        </div>
+        <script src="script.js"></script>
+    </div>
+</body>
+
+</html>
